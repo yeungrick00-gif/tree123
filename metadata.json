@@ -1,0 +1,7 @@
+{
+  "name": "Holiday Particle Magic",
+  "description": "A real-time interactive 3D particle system controlled by hand gestures. Features a Christmas tree photo cloud, shape morphing, and magical glow effects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
